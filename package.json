@@ -14,11 +14,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Seerable_Official/dsh-web-search-toggle.git"
+    "url": "git+https://github.com/SeerableOfficial/dsh-web-search-toggle.git"
   },
-  "homepage": "https://github.com/Seerable_Official/dsh-web-search-toggle",
+  "homepage": "https://github.com/SeerableOfficial/dsh-web-search-toggle",
   "bugs": {
-    "url": "https://github.com/Seerable_Official/dsh-web-search-toggle/issues"
+    "url": "https://github.com/SeerableOfficial/dsh-web-search-toggle/issues"
   },
   "type": "module",
   "main": "index.js",
