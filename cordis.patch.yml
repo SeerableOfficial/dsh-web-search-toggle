@@ -1,0 +1,5 @@
+# Bundle patch for dsh-web-search-toggle: mount the host half (client half is
+# auto-discovered from package.json dsh.client + exports["./client"]).
+- insert:
+    - id: dsh-web-search-toggle
+      name: 'dsh-web-search-toggle'
