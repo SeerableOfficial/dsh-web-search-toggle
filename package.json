@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "description": "Composer 'Web Search' toggle for the DeepSeek Harness Web UI. When on, the agent is forced (via a mandatory system-prompt directive) to call web_search before answering.",
   "keywords": [
-    "deepseek-harness",
     "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
     "plugin",
     "web-search",
     "composer",
