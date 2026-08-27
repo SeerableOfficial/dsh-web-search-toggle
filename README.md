@@ -18,6 +18,8 @@ per-conversation toggle.
 - Follows DSH's plugin conventions (`dsh.bundle.patch` + `dsh.client`), so it
   installs like any other DSH web-profile plugin.
 
+<img width="1912" height="1037" alt="Screenshot 2026-08-22 170659" src="https://github.com/user-attachments/assets/51ac6fb5-fb93-4a06-9c59-727aea3d25df" />
+
 ## How it works
 
 - **Client half** (`lib/client.js`): registers the toggle into the composer's
